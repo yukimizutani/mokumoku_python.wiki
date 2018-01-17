@@ -28,4 +28,7 @@
     - https://news.mynavi.jp/article/python-4/
     - http://giraffe.topaz.ne.jp/wiki/doku.php/py:lesson1
 
-## [2018/01/23](URL_to_wiki)
+## スケジュール
+
+- [2018/01/23](URL_to_wiki)
+- [template](URL_to_wiki)
