@@ -30,5 +30,5 @@
 
 ## スケジュール
 
-- [2018/01/23](URL_to_wiki)
-- [template](URL_to_wiki)
+- [2018/01/23](2018-01-23)
+- [template](template)
