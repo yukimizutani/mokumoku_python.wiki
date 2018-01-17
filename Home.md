@@ -14,13 +14,3 @@
     - http://giraffe.topaz.ne.jp/wiki/doku.php/py:lesson1
 
 ## 2018/01/23
-
-- 目的: Pythonとは？ + セットアップ
-- 項目
-    - Pythonの特徴
-    - Pythonと他の言語の比較
-    - Python2とPython3の違い
-    - Python3のインストール
-    - インタラクティブで基本処理(+ PyCharmインストール)
-    - PyCharmの使い方など
-- 参加者(敬称略):
